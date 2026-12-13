@@ -287,7 +287,9 @@ const bmHref = (m) => {
                   <span className="muted">
                     {n.book.title.replace(/_/g, ' ')} · стр. {n.page}
                   </span>
-                  {n.title && n.text && <span className="muted">«{n.text.slice(0, 100)}{n.text.length > 100 ? '…' : ''}»</span>}
+                  {n.title && n.text && (
+                    <span className="muted">«{n.text.slice(0, 100)}{n.text.length > 100 ? '…' : ''}»</span>
+                  )}
                 </Link>
               </div>
             ))}
